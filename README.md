@@ -26,8 +26,17 @@ Entering a work-order number fills the part name, specification, and quantity.
 Python, Flask, PostgreSQL 16, Docker Compose, and Jinja2.
 The app, database, and HTTPS proxy run as three containers on the factory network.
 
+## Screens
+
+Names, job numbers, and document numbers are not shown.
+
+![Pass rate by valve material and process step](docs/process-yield.png)
+
+![Role load and first-pass yield](docs/role-metrics.png)
+
+![Factory metric dictionary](docs/metric-dictionary.png)
+
 ## What this page does not include
 
 No application source, no database dump, no customer names, no order numbers,
-and no employee records. Screenshots, if added later, will show layout only.
-Names, job numbers, and document numbers are removed.
+and no employee records.
